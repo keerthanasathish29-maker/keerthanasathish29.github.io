@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A child-friendly educational guide to leukemia, treatment, and what doctors mean by relapse and treatment resistance.">
+<title>Brighter Days | Understanding Leukemia</title>
+<style>
+:root{--navy:#202746;--purple:#6654a5;--lav:#eeeafd;--pink:#f7dce9;--teal:#dff3ef;--ink:#30364b;--muted:#697087;--paper:#fffdfd;--line:#e9e6f1;--gold:#f5d98d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+header{background:rgba(255,253,253,.94);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{max-width:1100px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;color:var(--navy);letter-spacing:-.5px;font-size:1.15rem}.brand span{color:var(--purple)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:650}nav a:hover{color:var(--purple)}
+main{max-width:1100px;margin:auto;padding:0 22px}.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}.eyebrow{color:var(--purple);font-size:.78rem;font-weight:850;letter-spacing:1.6px;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,5vw,4.3rem);line-height:1.04;letter-spacing:-2px;color:var(--navy);margin:13px 0 20px}.hero h1 em{font-style:normal;color:var(--purple)}.hero p{font-size:1.08rem;color:var(--muted);max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{border:0;border-radius:999px;padding:12px 19px;font-weight:750;text-decoration:none;cursor:pointer;display:inline-block}.primary{background:var(--purple);color:white}.secondary{background:var(--lav);color:var(--purple)}.hero-art{min-height:320px;border-radius:34px;background:linear-gradient(145deg,#eeeafd,#fbe7ef 65%,#e0f4ef);display:grid;place-items:center;position:relative;overflow:hidden}.sun{width:170px;height:170px;border-radius:50%;background:#fff9e8;box-shadow:0 0 0 22px #ffffff55,0 0 0 44px #ffffff33;display:grid;place-items:center;font-size:4.5rem}.float{position:absolute;background:white;border-radius:18px;padding:11px 15px;box-shadow:0 8px 25px #3331;font-size:.9rem;font-weight:750}.f1{top:34px;left:25px}.f2{bottom:35px;right:20px}.f3{top:42px;right:25px}
+section{padding:48px 0}.section-head{max-width:700px;margin-bottom:25px}.section-head h2{font-size:2rem;line-height:1.15;color:var(--navy);margin:7px 0 10px;letter-spacing:-.7px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 7px 22px #27204b08}.card .emoji{font-size:1.8rem}.card h3{color:var(--navy);margin:9px 0 7px}.card p{color:var(--muted);margin:0;font-size:.96rem}.soft{background:#f8f6ff;border-radius:28px;padding:35px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.callout{border-radius:22px;padding:24px;background:var(--teal)}.callout.pink{background:#fff0f5}.callout h3{margin:0 0 8px;color:var(--navy)}.callout p{margin:0;color:#50586d}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:white;border:1px solid var(--line);border-radius:18px;padding:18px}.num{width:34px;height:34px;border-radius:50%;background:var(--lav);color:var(--purple);display:grid;place-items:center;font-weight:850}.step h3{font-size:1rem;margin:12px 0 5px;color:var(--navy)}.step p{font-size:.9rem;color:var(--muted);margin:0}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.tab{border:1px solid var(--line);background:white;color:var(--muted);border-radius:999px;padding:9px 15px;font-weight:750;cursor:pointer}.tab[aria-selected="true"]{background:var(--purple);color:white;border-color:var(--purple)}.tab-panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;min-height:150px}.tab-panel h3{margin-top:0;color:var(--navy)}
+.quiz{background:var(--navy);color:white;border-radius:28px;padding:30px}.quiz h2{color:white;margin-top:0}.quiz p{color:#e1e3ef}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}.answer{background:#fff;color:var(--navy);border:2px solid transparent;border-radius:14px;padding:13px;text-align:left;font-weight:700;cursor:pointer}.answer:hover{border-color:var(--gold)}#feedback{margin-top:15px;min-height:28px;font-weight:700;color:#f8e7a9}
+.glossary{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.term{border-bottom:1px solid var(--line);padding:12px 3px}.term b{color:var(--purple)}.term span{color:var(--muted)}
+footer{margin-top:40px;background:#f3f1fa;padding:30px 22px;color:var(--muted);font-size:.88rem}.foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{max-width:760px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:240px}.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.answers,.glossary{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">☀ Brighter <span>Days</span></div><nav aria-label="Main navigation"><a href="#learn">Learn</a><a href="#treatment">Treatment</a><a href="#relapse">Relapse & resistance</a><a href="#quiz">Quick quiz</a><a href="#words">Glossary</a></nav></div></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">A friendly guide to leukemia</div><h1>Knowledge can make the <em>unknown</em> feel smaller.</h1><p>Leukemia can bring many new words, questions, and feelings. This learning space explains the basics of leukemia, treatment, relapse, and treatment resistance in clear, kid-friendly language.</p><div class="actions"><a class="btn primary" href="#learn">Start learning ↓</a><a class="btn secondary" href="#words">Explore the glossary</a></div></div>
+ <div class="hero-art" aria-label="Illustration of a sunny day"><div class="sun">☀</div><div class="float f1">One step at a time</div><div class="float f2">You can ask questions</div><div class="float f3">Keep learning ✨</div></div>
+</section>
+<section id="learn">
+ <div class="section-head"><div class="eyebrow">01 · The basics</div><h2>What is leukemia?</h2><p>Leukemia is a type of cancer that begins in blood-forming tissue, such as the bone marrow. It affects the way certain blood cells are made.</p></div>
+ <div class="grid">
+  <article class="card"><div class="emoji">🦴</div><h3>Bone marrow</h3><p>Bone marrow is the soft tissue inside some bones. It makes blood cells, including red blood cells, white blood cells, and platelets.</p></article>
+  <article class="card"><div class="emoji">🩸</div><h3>Blood cells</h3><p>Blood cells have different jobs. Red cells carry oxygen, white cells help fight infection, and platelets help blood clot.</p></article>
+  <article class="card"><div class="emoji">🔬</div><h3>Leukemia cells</h3><p>In leukemia, abnormal blood-forming cells grow in an uncontrolled way and can interfere with healthy blood-cell production.</p></article>
+ </div>
+</section>
+<section class="soft" id="treatment">
+ <div class="section-head"><div class="eyebrow">02 · Understanding care</div><h2>How is leukemia treated?</h2><p>The care team chooses treatment based on the type of leukemia, its features, the person's age and health, and how the disease responds.</p></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><h3>Learn about the leukemia</h3><p>Doctors use tests to identify the leukemia type and understand its features.</p></div>
+  <div class="step"><div class="num">2</div><h3>Make a care plan</h3><p>The medical team and family discuss a treatment plan for that person.</p></div>
+  <div class="step"><div class="num">3</div><h3>Give treatment</h3><p>Treatment may include medicines such as chemotherapy, targeted therapy, or immunotherapy.</p></div>
+  <div class="step"><div class="num">4</div><h3>Check the response</h3><p>Doctors use follow-up tests to see how well treatment is working and guide next steps.</p></div>
+ </div>
+</section>
+<section id="relapse">
+ <div class="section-head"><div class="eyebrow">03 · Important concepts</div><h2>Relapse and treatment resistance</h2><p>These terms can sound similar, but they describe different situations. Select each topic to learn more.</p></div>
+ <div class="tabs" role="tablist" aria-label="Relapse and resistance topics">
+  <button class="tab" role="tab" aria-selected="true" data-tab="relapseInfo">Relapse</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="resistanceInfo">Treatment resistance</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="monitorInfo">Monitoring</button>
+ </div>
+ <div class="tab-panel" id="tabContent" role="tabpanel"><h3>What does relapse mean?</h3><p>Relapse means leukemia has returned after a period when tests showed it was gone or in remission. The care team will do tests to understand what is happening and discuss possible next steps.</p></div>
+ <div class="two" style="margin-top:18px">
+  <div class="callout"><h3>Remember</h3><p>Relapse is not anyone's fault. It is a medical change that doctors work to understand and treat.</p></div>
+  <div class="callout pink"><h3>Every person's experience is different</h3><p>Leukemia has different subtypes, and treatment decisions are made by a person's healthcare team.</p></div>
+ </div>
+</section>
+<section>
+ <div class="section-head"><div class="eyebrow">04 · Research focus</div><h2>Why do researchers study relapse and resistance?</h2><p>Researchers want to understand why leukemia sometimes returns or does not respond to a treatment as expected.</p></div>
+ <div class="grid">
+  <article class="card"><div class="emoji">🧬</div><h3>Leukemia cell changes</h3><p>Some leukemia cells may have features that help them survive a treatment. Researchers study these differences.</p></article>
+  <article class="card"><div class="emoji">🛡️</div><h3>The immune system</h3><p>The immune system helps protect the body. Scientists study how immune cells interact with leukemia cells.</p></article>
+  <article class="card"><div class="emoji">🧪</div><h3>Better monitoring</h3><p>Tests can help doctors look for very small amounts of leukemia and understand how a patient is responding.</p></article>
+ </div>
+</section>
+<section id="quiz">
+ <div class="quiz"><div class="eyebrow" style="color:#d8cdfd">Check what you learned</div><h2>Quick knowledge check</h2><p>What does the word <b>relapse</b> mean in leukemia?</p>
+  <div class="answers"><button class="answer" data-correct="false">When someone first learns they have leukemia</button><button class="answer" data-correct="true">When leukemia returns after a period of remission</button><button class="answer" data-correct="false">When the body makes extra red blood cells</button><button class="answer" data-correct="false">When a person finishes a regular checkup</button></div><div id="feedback" aria-live="polite"></div>
+ </div>
+</section>
+<section id="words">
+ <div class="section-head"><div class="eyebrow">05 · Helpful words</div><h2>Mini glossary</h2><p>Some words you may hear during leukemia care and research.</p></div>
+ <div class="glossary">
+  <div class="term"><b>Bone marrow</b><br><span>Soft tissue inside certain bones that makes blood cells.</span></div>
+  <div class="term"><b>Remission</b><br><span>A period when signs of leukemia have decreased or are not detected by the tests being used.</span></div>
+  <div class="term"><b>Relapse</b><br><span>When leukemia returns after a period of remission.</span></div>
+  <div class="term"><b>Treatment resistance</b><br><span>When leukemia cells do not respond to a treatment as expected.</span></div>
+  <div class="term"><b>Immunotherapy</b><br><span>A treatment that uses or helps the immune system fight disease.</span></div>
+  <div class="term"><b>Targeted therapy</b><br><span>A treatment designed to act on particular features of cancer cells.</span></div>
+  <div class="term"><b>Clinical team</b><br><span>Healthcare professionals who help plan and provide a person's care.</span></div>
+  <div class="term"><b>Monitoring</b><br><span>Tests and checkups that help doctors follow a person's health and response to treatment.</span></div>
+ </div>
+</section>
+</main>
+<footer><div class="foot"><div><b>☀ Brighter Days</b><br>Learn a little. Ask questions. Keep hope.</div><div class="disclaimer"><b>Educational note:</b> This website is a student-created educational prototype. It is for general learning only and is not medical advice. It does not replace guidance from a qualified healthcare professional. Treatment and outcomes vary; patients and families should discuss personal questions with their care team.</div></div></footer>
+<script>
+const content={
+ relapseInfo:{title:"What does relapse mean?",text:"Relapse means leukemia has returned after a period when tests showed it was gone or in remission. The care team will do tests to understand what is happening and discuss possible next steps."},
+ resistanceInfo:{title:"What does treatment resistance mean?",text:"Treatment resistance means leukemia cells are not responding to a treatment as expected. Researchers study why some cells survive and how treatments might work better. Resistance and relapse are related ideas, but they are not the same thing."},
+ monitorInfo:{title:"Why is monitoring important?",text:"Monitoring means checking a person's health and looking for signs of how leukemia is responding. Blood tests, bone marrow tests, and other specialized tests may be used when appropriate. The care team decides which tests are needed and when."}
+};
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected","false"));
+ btn.setAttribute("aria-selected","true");
+ const item=content[btn.dataset.tab];
+ document.getElementById("tabContent").innerHTML="<h3>"+item.title+"</h3><p>"+item.text+"</p>";
+}));
+document.querySelectorAll(".answer").forEach(btn=>btn.addEventListener("click",()=>{
+ const feedback=document.getElementById("feedback");
+ if(btn.dataset.correct==="true"){feedback.textContent="That's right! Relapse means leukemia has returned after a period of remission.";}
+ else{feedback.textContent="Not quite. Try again: relapse describes leukemia returning after a period of remission.";}
+}));
+</script>
+</body>
+</html>
